@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at top, #0f2027, #203a43, #000000);
+  color: white;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* 🔥 Main Title */
+h1 {
+  font-size: 50px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-top: 20px;
+  color: #00f7ff;
+
+  text-shadow: 
+    0 0 10px #00f7ff,
+    0 0 20px #00f7ff,
+    0 0 40px #00f7ff;
+}
+
+/* 🧊 Instruction Box (Glass Effect) */
+#instructions {
+  width: 60%;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 15px;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255,255,255,0.2);
+  box-shadow: 0 0 20px rgba(0,255,255,0.2);
+}
+
+/* 📋 Lists */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: linear-gradient(45deg, #00f7ff33, #00ff8855);
+  margin: 10px auto;
+  padding: 12px;
+  width: 70%;
+  border-radius: 10px;
+  font-size: 16px;
+
+  transition: 0.3s;
+}
+
+li:hover {
+  transform: scale(1.05);
+  background: linear-gradient(45deg, #00f7ff, #00ff88);
+  color: black;
+}
+
+/* 🎮 Buttons */
+button {
+  padding: 12px 25px;
+  margin-top: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+
+  background: linear-gradient(45deg, #00f7ff, #0077ff);
+  color: white;
+  cursor: pointer;
+
+  box-shadow: 0 0 15px #00f7ff;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px #00f7ff;
+}
+
+/* 🎯 Canvas Styling */
+canvas {
+  display: none;
+  margin: 20px auto;
+  border: 3px solid #00f7ff;
+  border-radius: 10px;
+
+  box-shadow: 
+    0 0 10px #00f7ff,
+    0 0 30px #00f7ff;
+
+  position: relative;
+  z-index: 1;
+}
+
+/* 🚀 Start Button */
+#startBtn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  padding: 15px 30px;
+  font-size: 20px;
+  border-radius: 10px;
+
+  background: linear-gradient(45deg, #00f7ff, #0077ff);
+  color: white;
+
+  box-shadow: 0 0 20px #00f7ff;
+  transition: 0.3s ease;
+  z-index: 10;
+}
+
+#startBtn:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+}

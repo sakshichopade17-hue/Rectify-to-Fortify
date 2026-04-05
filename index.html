@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rectify to Fortify</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{
+background-color:black;
+color:white;
+text-align:center;
+font-family: 'Orbitron', sans-serif;
+}
+</style>
+
+<style>
+canvas{
+border:2px solid white;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Rectify to Fortify</h1>
+
+
+<div id="instructions">
+
+<h2>Game Instructions</h2>
+
+<p>
+You are a player with a gun that shoots <b>AC current bullets</b>.
+Your goal is to power a <b>DC appliance</b>.
+</p>
+
+<p>
+But resistors block the current. Destroy them using your gun.
+</p>
+
+<p>
+Collect rectifier balls:
+</p>
+
+<ul>
+<li>Blue Ball → Half Wave Rectifier (HWR)</li>
+<li>Green Ball → Full Wave Rectifier (FWR)</li>
+</ul>
+
+<p>
+After collecting a rectifier, your AC current converts to DC
+and you can power the appliance.
+</p>
+
+<p>
+Controls:
+</p>
+
+<ul>
+<li>⬆ Arrow Up → Move Up</li>
+<li>⬇ Arrow Down → Move Down</li>
+<li>Spacebar → Shoot</li>
+</ul>
+
+<button onclick="showGame()">Continue</button>
+
+</div>
+
+<canvas id="gameCanvas" width="800" height="400" style="background : black;"></canvas>
+
+<button id="startBtn" onclick="startGame()" style="display:none;">
+Start Game
+</button>
+
+
+<script src="game.js"></script>
+
+</body>
+</html> 
